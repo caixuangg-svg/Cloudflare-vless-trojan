@@ -1,0 +1,6 @@
+name = "cason-vless"
+main = "_worker.js"
+compatibility_date = "2026-12-30"
+
+
+
