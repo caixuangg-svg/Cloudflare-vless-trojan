@@ -1,6 +1,8 @@
 name = "cason-vless-1230"
 main = "_worker.js"
 compatibility_date = "2026-12-30"
+no_bundle = true
+
 
 
 
